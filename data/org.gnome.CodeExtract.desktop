@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Code Extract Screenshot
+Comment=Extract code from screenshots using OCR
+Exec=python3 %{install_dir}/src/main.py
+Icon=org.gnome.CodeExtract
+Categories=Utility;Graphics;
+Terminal=false
+StartupNotify=true
+DBusActivatable=true

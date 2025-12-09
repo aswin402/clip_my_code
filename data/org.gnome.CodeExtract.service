@@ -1,0 +1,3 @@
+[D-BUS Service]
+Name=org.gnome.CodeExtract
+Exec=python3 %{install_dir}/src/main.py

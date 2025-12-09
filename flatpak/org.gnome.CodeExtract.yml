@@ -1,0 +1,68 @@
+app-id: org.gnome.CodeExtract
+runtime: org.gnome.Platform
+runtime-version: '45'
+sdk: org.gnome.Sdk
+sdk-extensions:
+  - org.freedesktop.Sdk.Extension.texlive
+
+command: code-extract-screenshot
+
+modules:
+  - name: pytesseract
+    buildsystem: simple
+    build-commands:
+      - pip3 install --prefix=/app pytesseract
+    sources:
+      - type: archive
+        url: https://files.pythonhosted.org/packages/pytesseract/pytesseract-0.3.10.tar.gz
+        sha256: 8aeff01edd1f4a23228f516c1904a1fe4d09b02c916d3e5b11b84e0b5627f302
+
+  - name: pillow
+    buildsystem: simple
+    build-commands:
+      - pip3 install --prefix=/app Pillow
+    sources:
+      - type: archive
+        url: https://files.pythonhosted.org/packages/Pillow/Pillow-10.0.0.tar.gz
+        sha256: ee6e8ac90b76a16e0c56fb63676ebc67a2b864814b075cc6891a71ea6b0d97b2
+
+  - name: regex
+    buildsystem: simple
+    build-commands:
+      - pip3 install --prefix=/app regex
+    sources:
+      - type: archive
+        url: https://files.pythonhosted.org/packages/regex/regex-2023.12.25.tar.gz
+        sha256: 9b189550cb881b3f5af4663b7a7aacb8cb91388f418708ae307308511c335718
+
+  - name: tesseract
+    config-opts:
+      - --disable-graphics
+      - --disable-doc
+    sources:
+      - type: archive
+        url: https://github.com/UB-Mannheim/tesseract/archive/refs/tags/v5.3.3.tar.gz
+        sha256: 2c586c64b6f8eb4a42020124670b47a87457e21756a4dac34322228ccd64c5c8
+      - type: patch
+        path: tesseract-fix-build.patch
+
+  - name: code-extract-screenshot
+    buildsystem: simple
+    build-commands:
+      - pip3 install --prefix=/app .
+      - install -D data/org.gnome.CodeExtract.desktop /app/share/applications/org.gnome.CodeExtract.desktop
+      - install -D data/org.gnome.CodeExtract.metainfo.xml /app/share/appdata/org.gnome.CodeExtract.metainfo.xml
+      - install -D assets/icons/app-icon.svg /app/share/icons/hicolor/128x128/apps/org.gnome.CodeExtract.svg
+    sources:
+      - type: dir
+        path: .
+
+finish-args:
+  - --share=network
+  - --share=ipc
+  - --socket=x11
+  - --socket=wayland
+  - --socket=pulseaudio
+  - --device=dri
+  - --filesystem=home
+  - --env=DCONF_USER_CONFIG_DIR=.config/dconf

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.gnome.CodeExtract</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0+</project_license>
+  <name>Code Extract Screenshot</name>
+  <summary>Extract code from screenshots using OCR</summary>
+  <description>
+    <p>
+      A GNOME-native desktop application that captures screenshots and automatically extracts code using OCR.
+      The extracted code is automatically detected for programming language, formatted, and presented in a
+      syntax-highlighted code viewer with options to copy to clipboard or save to file.
+    </p>
+    <p>Features:</p>
+    <ul>
+      <li>Capture area, window, or fullscreen</li>
+      <li>Automatic OCR with Tesseract</li>
+      <li>Programming language detection</li>
+      <li>Automatic code formatting</li>
+      <li>Syntax highlighting with GtkSourceView</li>
+      <li>Copy to clipboard functionality</li>
+      <li>Save extracted code to file</li>
+      <li>Full GNOME 45+ integration with Libadwaita</li>
+    </ul>
+  </description>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://example.com/screenshot1.png</image>
+    </screenshot>
+  </screenshots>
+  <url type="homepage">https://github.com/yourusername/code-extract-screenshot</url>
+  <url type="bugtracker">https://github.com/yourusername/code-extract-screenshot/issues</url>
+  <url type="help">https://github.com/yourusername/code-extract-screenshot/wiki</url>
+  <url type="donation">https://github.com/sponsors/yourusername</url>
+  <developer_name>Code Extract Contributors</developer_name>
+  <update_contact>your-email@example.com</update_contact>
+  <launchable type="desktop-id">org.gnome.CodeExtract.desktop</launchable>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="1.0.0" date="2024-01-01">
+      <description>
+        <p>Initial release</p>
+        <ul>
+          <li>Screenshot capture (area, window, fullscreen)</li>
+          <li>OCR text extraction</li>
+          <li>Code language detection and formatting</li>
+          <li>Syntax highlighting</li>
+          <li>Clipboard and file save options</li>
+        </ul>
+      </description>
+    </release>
+  </releases>
+</component>

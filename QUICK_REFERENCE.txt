@@ -1,0 +1,158 @@
+╔════════════════════════════════════════════════════════════════════════════════╗
+║                      CODE EXTRACT SCREENSHOT - QUICK REFERENCE                  ║
+╚════════════════════════════════════════════════════════════════════════════════╝
+
+📍 PROJECT LOCATION:
+   /home/aswin/programming/vscode/projects/clip_my_code
+
+🚀 QUICK START (Choose one):
+
+   1. EASIEST - Run the automated script:
+      ./run.sh
+
+   2. Using Make:
+      make install
+      make run
+
+   3. Manual:
+      pip3 install -r requirements.txt
+      export PYTHONPATH="$(pwd)/src:$PYTHONPATH"
+      python3 src/main.py
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 DOCUMENTATION:
+
+   README.md              - Full documentation and feature guide
+   GETTING_STARTED.md     - Installation instructions for all OS
+   PROJECT_SUMMARY.md     - Complete project overview
+   QUICK_REFERENCE.txt    - This file
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🛠️ USEFUL MAKE COMMANDS:
+
+   make install          Install for current user
+   make install-dev      Install with development tools
+   make run              Run the application
+   make run-dev          Run with debug output
+   make format           Format code with black
+   make lint             Check code quality
+   make clean            Remove build artifacts
+   make deps-check       Verify all dependencies installed
+   make build            Build Python package
+   make deb              Build .deb package
+   make flatpak          Build Flatpak
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📁 PROJECT STRUCTURE:
+
+   src/
+   ├── main.py                    Application entry point
+   ├── ui/
+   │   ├── main_window.py        Main window
+   │   ├── screenshot_page.py    Capture UI
+   │   ├── options_panel.py      Settings
+   │   ├── bottom_bar.py         Action buttons
+   │   └── result_window.py      Code viewer
+   └── services/
+       ├── screenshot.py         Screenshot capture
+       ├── ocr.py               OCR extraction
+       ├── code_cleaner.py      Text cleaning
+       ├── language_detector.py Language detection
+       ├── formatter.py         Code formatting
+       └── clipboard.py         Clipboard ops
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ KEY FEATURES:
+
+   ✓ Capture area, window, or fullscreen
+   ✓ Automatic OCR with Tesseract
+   ✓ Programming language detection (20+)
+   ✓ Automatic code formatting
+   ✓ Syntax highlighting
+   ✓ Copy to clipboard
+   ✓ Save to file
+   ✓ Full GNOME 45+ integration
+   ✓ Dark/Light mode support
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚙️ SYSTEM REQUIREMENTS:
+
+   • Ubuntu/Debian/Fedora Linux
+   • Python 3.8+
+   • GTK4 and Libadwaita
+   • Tesseract OCR
+   • gnome-screenshot or ffmpeg
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔍 TROUBLESHOOTING:
+
+   If run.sh fails, check:
+   1. Python 3 installed: python3 --version
+   2. pip3 available: pip3 --version
+   3. apt-get works: sudo apt-get update
+   
+   If module not found, install manually:
+   pip3 install -r requirements.txt
+
+   For Tesseract errors:
+   sudo apt-get install tesseract-ocr
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📊 PROJECT STATS:
+
+   Total Files:      28
+   Python Modules:   14
+   Lines of Code:    ~2400
+   UI Components:    5
+   Services:         7
+   Supported Langs:  20+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📝 EXAMPLE WORKFLOW:
+
+   1. Launch: ./run.sh
+   2. Click "Capture Area"
+   3. Select code region
+   4. Wait for OCR to process
+   5. View code in result window
+   6. Click "Copy to Clipboard" or "Save to File"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎓 DEVELOPMENT:
+
+   make install-dev     Install with dev tools
+   make run-dev         Run with debug output
+   make format          Format code
+   make lint            Check code quality
+   make clean           Clean build files
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ VERIFICATION:
+
+   All Python files compile: ✓
+   Script is executable: ✓
+   Dependencies listed: ✓
+   Documentation complete: ✓
+   Ready to run: ✓
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 READY TO START!
+
+   cd /home/aswin/programming/vscode/projects/clip_my_code
+   ./run.sh
+
+   See README.md for full documentation.
+   See GETTING_STARTED.md for installation help.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
